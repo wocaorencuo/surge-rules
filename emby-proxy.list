@@ -12,6 +12,8 @@ DOMAIN-SUFFIX,us.chilledmelon.com
 # 折纸（端口 443）
 DOMAIN-SUFFIX,cdn.zhezhi.art
 DOMAIN-SUFFIX,emby101.origamiart.uk
+DOMAIN-SUFFIX,xzxz.origamiart.fun
+DOMAIN-SUFFIX,cdn.origamiart.fun
 
 # Nebula星云（端口 443）
 DOMAIN-SUFFIX,emby.nebula-media.org
